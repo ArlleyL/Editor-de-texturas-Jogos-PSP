@@ -1,0 +1,114 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color:white;
+}
+.section{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 100vh;
+}
+.div-input{
+    margin: 15px;
+}
+button{
+    border-radius: 5px;
+    border: none;
+}
+button:hover{
+    background-color: white;
+    color:black;
+}
+.delete-btn{
+    padding: 10px;
+    width: 40px;
+    background-color: red;
+    color:white;
+    border-radius: 5px;
+    border: none;
+}
+.delete-btn:hover{
+    background-color: white;
+    color:black
+}
+input{
+    padding: 10px;
+    width: 250px;
+    font-size: small;
+    background-color: rgb(83, 83, 83);
+    color:white;
+    border-radius: 5px;
+}
+.input-path{
+    padding: 10px;
+    width:275px;
+}
+.bar{
+    padding: 10px;
+    width: 50px;
+    background-color: rgb(152, 3, 232);
+    color:white;
+}
+.bar:hover{
+    background-color: white;
+    color:black;
+}
+.name-img{
+
+}
+select{
+    padding: 10px;
+    background-color:rgb(122, 3, 186);
+    color:white;
+}
+option{
+    background-color: rgb(232, 232, 232);
+    color:black;
+}
+.add-path{
+    padding: 10px;
+    margin: 15px;
+    background-color: rgb(1, 244, 1);
+}
+
+.path-saved{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+textarea{
+    height: 250px;
+    width: 350px;
+    padding: 5px;
+    background-color: rgb(83, 83, 83);
+    color:white;
+}
+.delete-path, .delete-line{
+    margin: 10px;
+    padding: 10px;
+    background-color: red;
+    color:white;
+}
+.delete-line{
+    background-color: rgb(255, 132, 0);
+    color:black;
+}
+.delete-line:hover{
+    background-color: white;
+    color:black;
+}

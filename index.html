@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de Texturas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="section">
+        <label for="input-path">coloque o caminho do arquivo:</label>
+        <div class="div-input">
+            <button class="delete-btn" onclick="deleteTextField()">X</button>
+            <input type="text" name="input-path" class="input-path">
+            <button class="bar" onclick="barBtn()">/</button>
+        </div>
+        <label for="name-img">código do arquivo</label>
+        <div>
+            <input type="text" name="name-img" class="name-img">
+            <select class="select-value">
+                <option value="last" selected>8 ultimos</option>
+                <option value="middle">8 do meio</option>
+                <option value="first">8 primeiros</option>
+                <option value="all">completo</option>
+            </select>
+        </div>
+            <button onclick="addPath()" class="add-path">adicionar caminho</button>
+    </section>
+    <section class="path-saved">
+        <label for="paths-area" style="margin-top: 40px;">Caminhos salvos</label>
+        <button class="copy" style="padding: 5px;width: 80px;margin: 20px;">Copiar</button>
+        <textarea name="paths-area" readonly></textarea>
+        <button class="delete-line" onclick="deletePath()">Deletar linha</button>
+        <button class="delete-path" onclick="deleteAllPath()">Deletar Tudo</button>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
